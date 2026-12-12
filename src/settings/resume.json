@@ -176,7 +176,7 @@
         {
             "name": "Tools",
             "level": "Intermediate",
-            "keywords": ["Microsoft Office", "GitHub", "VS Code", "Postman", "Figma", "Laragon", "OBS Studio", "Cisco Packet Tracer", "XAMPP"]
+            "keywords": ["Microsoft Office", "GitHub", "VS Code", "Postman", "Figma", "Laragon", "OBS Studio", "Cisco Packet Tracer", "XAMPP", "Prisma", "Docker"]
         }
     ],
     "languages": [
