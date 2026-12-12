@@ -245,28 +245,6 @@
             ]
         },
         {
-            "name": "Project Website",
-            "description": "I developed a personal portfolio website to showcase my skills and projects. The website features a responsive design and interactive elements to enhance the user experience, allowing visitors to easily navigate through my portfolio and learn more about my work.",
-            "highlights": ["Developed a personal portfolio website to showcase my skills, projects, and my experiments."],
-            "keywords": ["Web Development", "Svelte", "TailwindCSS"],
-            "startDate": "May 2026",
-            "url": "https://griazzlabs.netlify.app/",
-            "star": {
-                "situation": "The situation was that I wanted to create a personal portfolio website to showcase my skills, projects, and experiences as a Computer Science student. I identified the need for a professional online presence to connect with potential collaborators and employers.",
-                "task": "My task was to design and develop a personal portfolio website that would effectively present my work and my experiment. I aimed to create an intuitive user interface that would allow visitors to easily navigate through my portfolio and learn more about my skills and experiences.",
-                "action": "To achieve this, I utilized Svelte and TailwindCSS to build a responsive and visually appealing website. I focused on creating a clean layout with interactive elements that would enhance the user experience. I also ensured that the website was optimized for performance and accessibility, allowing visitors to easily access my portfolio from various devices.",
-                "result": "As a result, the personal portfolio website received positive feedback from visitors who found it informative and visually appealing. It effectively showcased my skills, projects, and experiences, helping me establish a professional online presence."
-            },
-            "images": [
-                "images/labsPhoto.webp",
-                "images/labsPhoto2.webp",
-                "images/labsPhoto3.webp",
-                "images/labsPhoto4.webp",
-                "images/labsPhoto5.webp",
-                "images/labsPhoto6.webp"
-            ]
-        },
-        {
             "name": "goMind",
             "description": "GoMind is a browser-based 9x9 Go AI web game developed with a single-file React architecture. It features a complete Go game engine that implements Monte Carlo Tree Search (MCTS) and Policy Network concepts to create an interactive AI opponent.",
             "highlights": ["Machine Learning"],
