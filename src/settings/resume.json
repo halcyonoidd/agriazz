@@ -282,6 +282,37 @@
             "images": [
                 "images/goMindPhoto.webp"
             ]
+        },
+        {
+            "name": "MERQURY",
+            "description": "I built MERQURY, a personal finance management app that brings accounts, transactions, monthly budgets, savings goals, and spending insights together in one workspace. It features secure authentication and a responsive interface, built with Next.js, NestJS, TypeScript, PostgreSQL, and Prisma. MERQURY helps users organize their financial records; it does not transfer real money or process payments.",
+            "highlights": [
+                "Built a finance dashboard to organize accounts, transactions, and categories.",
+                "Added monthly budgets with spending progress and savings goals with contribution tracking.",
+                "Implemented account archiving and restoration, plus settings for currency and appearance.",
+                "Developed a full-stack application with Next.js, NestJS, PostgreSQL, and Prisma."
+            ],
+            "keywords": [
+                "Personal Finance",
+                "Next.js",
+                "NestJS",
+                "TypeScript",
+                "PostgreSQL",
+                "Prisma",
+                "Tailwind CSS"
+            ],
+            "startDate": "December 2026",
+            "url": "https://usemerqury.vercel.app/",
+            "star": {
+                "situation": "I wanted to create a clearer way to understand spending, organize financial accounts, and keep track of monthly plans and savings progress.",
+                "task": "My task was to build a personal finance app that brings these tools together in an intuitive workspace while keeping each user's financial records protected.",
+                "action": "I built the frontend with Next.js and the API with NestJS, using TypeScript, PostgreSQL, and Prisma. I implemented authentication, account and transaction management, monthly budgets, savings goals, and user preferences, then created a responsive interface with a dark Obsidian and Emerald visual identity.",
+                "result": "The result is a full-stack finance workspace where users can review their accounts, record transactions, monitor budget progress, and track savings goals in one place. The app organizes records and virtual ledger entries without moving real money or processing payments."
+            },
+            "images": [
+                "images/merqury.webp",
+                "images/merqury2.webp"
+            ]
         }
     ]
 }
